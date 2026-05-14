@@ -1,3 +1,5 @@
-# Synapse
+# Synapse AI
 
-https://synapse-ai.biz/
+Bespoke machine intelligence.
+
+[synapse-ai.biz](https://synapse-ai.biz/)
